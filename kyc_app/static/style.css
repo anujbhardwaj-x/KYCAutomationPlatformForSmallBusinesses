@@ -1,0 +1,13 @@
+body {
+  background-color: #2c3338;
+  color: #eee;
+  font-family: 'Open Sans', sans-serif;
+  padding: 20px;
+}
+button {
+  padding: 8px 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
